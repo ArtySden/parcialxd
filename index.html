@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduSecundaria - Catálogo de Cursos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="hero">
+    <div>
+      <h1>EduSecundaria</h1>
+      <p>Refuerza tus materias favoritas y prepárate mejor para tus clases.</p>
+    </div>
+  </header>
+
+  <main class="contenedor">
+
+    <section class="panel-busqueda">
+      <input type="text" id="buscador" placeholder="Buscar curso por nombre...">
+
+      <div class="categorias">
+        <button class="btn-filtro activo" data-categoria="Todos">Todos</button>
+        <button class="btn-filtro" data-categoria="Matemática">Matemática</button>
+        <button class="btn-filtro" data-categoria="Comunicación">Comunicación</button>
+        <button class="btn-filtro" data-categoria="Ciencias">Ciencias</button>
+        <button class="btn-filtro" data-categoria="Historia">Historia</button>
+        <button class="btn-filtro" data-categoria="Inglés">Inglés</button>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="titulo-seccion">Cursos disponibles</h2>
+      <div id="catalogo" class="catalogo"></div>
+    </section>
+
+    <section class="consulta">
+      <h2>Formulario de Consulta</h2>
+
+      <form id="formulario">
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" placeholder="Escribe tu nombre">
+
+        <label for="correo">Correo</label>
+        <input type="email" id="correo" placeholder="ejemplo@gmail.com">
+
+        <label for="cursoInteres">Curso de interés</label>
+        <select id="cursoInteres">
+          <option value="">Seleccione un curso</option>
+        </select>
+
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" placeholder="Escribe tu consulta"></textarea>
+
+        <button type="submit">Enviar consulta</button>
+
+        <p id="mensajeFormulario"></p>
+      </form>
+    </section>
+
+  </main>
+
+  <div class="modal" id="modal">
+    <div class="modal-contenido">
+      <span class="cerrar" id="cerrarModal">&times;</span>
+      <div id="detalleCurso"></div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 EduSecundaria - Catálogo académico</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

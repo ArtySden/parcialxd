@@ -1,0 +1,110 @@
+[
+    {
+      "id": 1,
+      "nombre": "Álgebra para Secundaria",
+      "categoria": "Matemática",
+      "nivel": "Básico",
+      "profesor": "Lucía Fernández",
+      "duracion": "5 semanas",
+      "precio": 90,
+      "disponible": true,
+      "imagen": "algebra.jpg",
+      "descripcion": "Curso para reforzar operaciones algebraicas, ecuaciones y problemas matemáticos escolares.",
+      "temario": [
+        "Expresiones algebraicas",
+        "Ecuaciones de primer grado",
+        "Productos notables",
+        "Factorización"
+      ]
+    },
+    {
+      "id": 2,
+      "nombre": "Comprensión Lectora",
+      "categoria": "Comunicación",
+      "nivel": "Intermedio",
+      "profesor": "Rosa Salazar",
+      "duracion": "4 semanas",
+      "precio": 75,
+      "disponible": true,
+      "imagen": "comprelectora.jpg",
+      "descripcion": "Curso orientado a mejorar la interpretación de textos, identificación de ideas principales y análisis crítico.",
+      "temario": [
+        "Tipos de textos",
+        "Idea principal",
+        "Inferencias",
+        "Preguntas de comprensión"
+      ]
+    },
+    {
+      "id": 3,
+      "nombre": "Biología Escolar",
+      "categoria": "Ciencias",
+      "nivel": "Básico",
+      "profesor": "Miguel Herrera",
+      "duracion": "6 semanas",
+      "precio": 100,
+      "disponible": false,
+      "imagen": "biologia.jpg",
+      "descripcion": "Curso para aprender conceptos importantes de biología como células, sistemas del cuerpo humano y ecosistemas.",
+      "temario": [
+        "La célula",
+        "Sistema digestivo",
+        "Sistema circulatorio",
+        "Ecosistemas"
+      ]
+    },
+    {
+      "id": 4,
+      "nombre": "Historia del Perú",
+      "categoria": "Historia",
+      "nivel": "Intermedio",
+      "profesor": "Daniela Paredes",
+      "duracion": "5 semanas",
+      "precio": 85,
+      "disponible": true,
+      "imagen": "historiadelperu.jpg",
+      "descripcion": "Curso de repaso sobre las principales etapas de la historia peruana desde culturas antiguas hasta la república.",
+      "temario": [
+        "Culturas preincas",
+        "Imperio Inca",
+        "Virreinato",
+        "Independencia del Perú"
+      ]
+    },
+    {
+      "id": 5,
+      "nombre": "Inglés Básico A1",
+      "categoria": "Inglés",
+      "nivel": "Básico",
+      "profesor": "Kevin Morales",
+      "duracion": "4 semanas",
+      "precio": 95,
+      "disponible": true,
+      "imagen": "ingles.jpg",
+      "descripcion": "Curso inicial para aprender vocabulario, saludos, presente simple y frases básicas en inglés.",
+      "temario": [
+        "Greetings",
+        "Personal information",
+        "Present simple",
+        "Basic vocabulary"
+      ]
+    },
+    {
+      "id": 6,
+      "nombre": "Geometría Práctica",
+      "categoria": "Matemática",
+      "nivel": "Intermedio",
+      "profesor": "Pedro Castillo",
+      "duracion": "5 semanas",
+      "precio": 90,
+      "disponible": true,
+      "imagen": "geometria.jpg",
+      "descripcion": "Curso para reforzar figuras geométricas, áreas, perímetros y resolución de problemas.",
+      "temario": [
+        "Ángulos",
+        "Triángulos",
+        "Cuadriláteros",
+        "Áreas y perímetros"
+      ]
+    }
+  ]
